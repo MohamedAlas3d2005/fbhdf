@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سنجافيه | Sinjafeh Café</title>
+    <link rel="icon" href="./logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <img src="./logo.png" alt="سنجافيه" class="preloader-logo">
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <img src="./logo.png" alt="سنجافيه">
+                <span data-ar="سنجافيه" data-en="Sinjafeh">سنجافيه</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="active" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="#about" data-ar="من نحن" data-en="About">من نحن</a></li>
+                <li><a href="#menu" data-ar="القائمة" data-en="Menu">القائمة</a></li>
+                <li><a href="#gallery" data-ar="الأجواء" data-en="Gallery">الأجواء</a></li>
+                <li><a href="#location" data-ar="الموقع" data-en="Location">الموقع</a></li>
+                <li><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">
+                    <span class="lang-toggle-inner">
+                        <span class="lang-option lang-ar active">ع</span>
+                        <span class="lang-option lang-en">EN</span>
+                        <span class="lang-slider"></span>
+                    </span>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-bg">
+            <div class="hero-slide active" style="background-image: url('10.jpeg')"></div>
+            <div class="hero-slide" style="background-image: url('cafe-photo.png')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-logo-wrapper animate-on-scroll">
+                <img src="./logo.png" alt="سنجافيه" class="hero-logo">
+            </div>
+            <h1 class="hero-title animate-on-scroll">
+                <span class="hero-title-line" data-ar="مرحباً بكم في" data-en="Welcome to">مرحباً بكم في</span>
+                <span class="hero-title-main" data-ar="سنجافيه" data-en="Sinjafeh">سنجافيه</span>
+            </h1>
+            <p class="hero-subtitle animate-on-scroll" data-ar="حيث تلتقي النكهات الأصيلة بالأجواء العصرية" data-en="Where authentic flavors meet modern vibes">حيث تلتقي النكهات الأصيلة بالأجواء العصرية</p>
+            <div class="hero-divider animate-on-scroll">
+                <span class="divider-line"></span>
+                <i class="fas fa-mug-hot"></i>
+                <span class="divider-line"></span>
+            </div>
+            <div class="hero-cta animate-on-scroll">
+                <a href="#menu" class="btn btn-primary" data-ar="استكشف القائمة" data-en="Explore Menu">استكشف القائمة</a>
+                <a href="#contact" class="btn btn-outline" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span data-ar="اكتشف المزيد" data-en="Discover More">اكتشف المزيد</span>
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-bg-pattern"></div>
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag" data-ar="تعرف علينا" data-en="Get to Know Us">تعرف علينا</span>
+                <h2 class="section-title" data-ar="من نحن" data-en="About Us">من نحن</h2>
+                <div class="section-divider">
+                    <span></span><i class="fas fa-coffee"></i><span></span>
+                </div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image animate-on-scroll">
+                    <div class="about-image-wrapper">
+                        <img src="./cafe-photo.png" alt="سنجافيه">
+                        <div class="about-image-overlay">
+                            <div class="about-image-frame"></div>
+                        </div>
+                    </div>
+                    <div class="about-experience-badge">
+                        <span class="badge-number" data-ar="تجربة" data-en="Unique">تجربة</span>
+                        <span class="badge-text" data-ar="فريدة" data-en="Experience">فريدة</span>
+                    </div>
+                </div>
+                <div class="about-content animate-on-scroll">
+                    <h3 class="about-heading"><span data-ar="قصة" data-en="The Story of">قصة</span> <span class="text-accent" data-ar="سنجافيه" data-en="Sinjafeh">سنجافيه</span></h3>
+                    <p class="about-text" data-ar="في قلب محطة سما على طريق الرياض - القصيم، يقع سنجافيه كواحة استراحة مميزة للمسافرين ومحبي القهوة. نقدم لكم تجربة فريدة تجمع بين أصالة القهوة العربية وإبداع المشروبات العصرية." data-en="In the heart of Sama Station on the Riyadh-Qassim highway, Sinjafeh stands as a unique rest oasis for travelers and coffee lovers. We offer you a unique experience that combines the authenticity of Arabic coffee with the creativity of modern beverages.">في قلب محطة سما على طريق الرياض - القصيم، يقع سنجافيه كواحة استراحة مميزة للمسافرين ومحبي القهوة. نقدم لكم تجربة فريدة تجمع بين أصالة القهوة العربية وإبداع المشروبات العصرية.</p>
+                    <p class="about-text" data-ar="نؤمن بأن كل فنجان قهوة يروي قصة، ونسعى لأن تكون قصتكم معنا مليئة بالدفء والنكهات المميزة. فريقنا المتخصص يحرص على تقديم أجود أنواع القهوة والمشروبات مع لمسة من الضيافة السعودية الأصيلة." data-en="We believe every cup of coffee tells a story, and we strive to make your story with us full of warmth and distinctive flavors. Our specialized team is committed to serving the finest coffee and beverages with a touch of authentic Saudi hospitality.">نؤمن بأن كل فنجان قهوة يروي قصة، ونسعى لأن تكون قصتكم معنا مليئة بالدفء والنكهات المميزة. فريقنا المتخصص يحرص على تقديم أجود أنواع القهوة والمشروبات مع لمسة من الضيافة السعودية الأصيلة.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-mug-hot"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4 data-ar="قهوة مختصة" data-en="Specialty Coffee">قهوة مختصة</h4>
+                                <p data-ar="أجود حبوب البن المحمصة بعناية" data-en="Finest carefully roasted coffee beans">أجود حبوب البن المحمصة بعناية</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-cookie-bite"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4 data-ar="حلويات طازجة" data-en="Fresh Pastries">حلويات طازجة</h4>
+                                <p data-ar="معجنات وحلويات محضرة يومياً" data-en="Pastries and desserts prepared daily">معجنات وحلويات محضرة يومياً</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-couch"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4 data-ar="أجواء مريحة" data-en="Cozy Atmosphere">أجواء مريحة</h4>
+                                <p data-ar="تصميم عصري يوفر الراحة والخصوصية" data-en="Modern design providing comfort and privacy">تصميم عصري يوفر الراحة والخصوصية</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-road"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4 data-ar="موقع استراتيجي" data-en="Strategic Location">موقع استراتيجي</h4>
+                                <p data-ar="على طريق الرياض - القصيم مباشرة" data-en="Directly on the Riyadh-Qassim highway">على طريق الرياض - القصيم مباشرة</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter -->
+    <section id="stats">
+        <div class="stats-bg" style="background-image: url('3.png')"></div>
+        <div class="stats-overlay"></div>
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-icon"><i class="fas fa-coffee"></i></div>
+                    <div class="stat-number" data-target="5000">0</div>
+                    <div class="stat-label" data-ar="فنجان قهوة يومياً" data-en="Cups of Coffee Daily">فنجان قهوة يومياً</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number" data-target="1200">0</div>
+                    <div class="stat-label" data-ar="عميل سعيد" data-en="Happy Customers">عميل سعيد</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-icon"><i class="fas fa-utensils"></i></div>
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label" data-ar="صنف في القائمة" data-en="Menu Items">صنف في القائمة</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-icon"><i class="fas fa-star"></i></div>
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label" data-ar="% رضا العملاء" data-en="% Customer Satisfaction">% رضا العملاء</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag" data-ar="اكتشف نكهاتنا" data-en="Discover Our Flavors">اكتشف نكهاتنا</span>
+                <h2 class="section-title" data-ar="القائمة" data-en="Our Menu">القائمة</h2>
+                <div class="section-divider">
+                    <span></span><i class="fas fa-mug-hot"></i><span></span>
+                </div>
+            </div>
+
+            <!-- Menu Filter -->
+            <div class="menu-filter animate-on-scroll">
+                <button class="filter-btn active" data-filter="all" data-ar="الكل" data-en="All">الكل</button>
+                <button class="filter-btn" data-filter="hot" data-ar="مشروبات ساخنة" data-en="Hot Drinks">مشروبات ساخنة</button>
+                <!-- <button class="filter-btn" data-filter="cold" data-ar="مشروبات باردة" data-en="Cold Drinks">مشروبات باردة</button> -->
+                <!-- <button class="filter-btn" data-filter="food" data-ar="المأكولات" data-en="Food">المأكولات</button> -->
+                <button class="filter-btn" data-filter="dessert" data-ar="الحلويات" data-en="Desserts">الحلويات</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid">
+                <!-- Hot Drinks -->
+                <div class="menu-card animate-on-scroll" data-category="hot">
+                    <div class="menu-card-image">
+                        <img src="9.jpeg" alt="إسبريسو">
+                        <div class="menu-card-badge" data-ar="مميز" data-en="Special">مميز</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-ar="إسبريسو" data-en="Espresso">إسبريسو</h3>
+                            <span class="menu-price" data-ar="15 ر.س" data-en="15 SAR">15 ر.س</span>
+                        </div>
+                        <p data-ar="شوت إسبريسو مركز من أجود حبوب البن المحمصة" data-en="Concentrated espresso shot from the finest roasted coffee beans">شوت إسبريسو مركز من أجود حبوب البن المحمصة</p>
+                    </div>
+                </div>
+
+                <div class="menu-card animate-on-scroll" data-category="hot">
+                    <div class="menu-card-image">
+                        <img src="7.jpeg" alt="كابتشينو">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-ar="كابتشينو" data-en="Cappuccino">كابتشينو</h3>
+                            <span class="menu-price" data-ar="20 ر.س" data-en="20 SAR">20 ر.س</span>
+                        </div>
+                        <p data-ar="إسبريسو مع حليب مبخر ورغوة كريمية ناعمة" data-en="Espresso with steamed milk and smooth creamy foam">إسبريسو مع حليب مبخر ورغوة كريمية ناعمة</p>
+                    </div>
+                </div>
+
+                 <div class="menu-card animate-on-scroll" data-category="hot">
+                    <div class="menu-card-image">
+                        <img src="1.png" alt="لاتيه">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-ar="لاتيه" data-en="Latte">لاتيه</h3>
+                            <span class="menu-price" data-ar="22 ر.س" data-en="22 SAR">22 ر.س</span>
+                        </div>
+                        <p data-ar="قهوة ناعمة مع حليب مبخر وفن اللاتيه المميز" data-en="Smooth coffee with steamed milk and distinctive latte art">قهوة ناعمة مع حليب مبخر وفن اللاتيه المميز</p>
+                    </div>
+                </div>
+
+                <div class="menu-card animate-on-scroll" data-category="hot">
+                    <div class="menu-card-image">
+                        <img src="1.png" alt="قهوة عربية">
+                        <div class="menu-card-badge" data-ar="تراثي" data-en="Heritage">تراثي</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-ar="قهوة عربية" data-en="Arabic Coffee">قهوة عربية</h3>
+                            <span class="menu-price" data-ar="12 ر.س" data-en="12 SAR">12 ر.س</span>
+                        </div>
+                        <p data-ar="قهوة عربية أصيلة مع الهيل والزعفران" data-en="Authentic Arabic coffee with cardamom and saffron">قهوة عربية أصيلة مع الهيل والزعفران</p>
+                    </div>
+                </div> 
+
+                <!-- Cold Drinks -->
+                <!-- <div class="menu-card animate-on-scroll" data-category="cold">
+                    <div class="menu-card-image">
+                        <img src="1.png" alt="آيس لاتيه">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-ar="آيس لاتيه" data-en="Iced Latte">آيس لاتيه</h3>
+                            <span class="menu-price" data-ar="25 ر.س" data-en="25 SAR">25 ر.س</span>
+                        </div>
+                        <p data-ar="لاتيه مثلج منعش مع حليب بارد وثلج" data-en="Refreshing iced latte with cold milk and ice">لاتيه مثلج منعش مع حليب بارد وثلج</p>
+                    </div>
+                </div> -->
+<!-- 
+                <div class="menu-card animate-on-scroll" data-category="cold">
+                    <div class="menu-card-image">
+                        <img src="1.png" alt="موكا مثلج">
+                        <div class="menu-card-badge" data-ar="الأكثر طلباً" data-en="Best Seller">الأكثر طلباً</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-ar="موكا مثلج" data-en="Iced Mocha">موكا مثلج</h3>
+                            <span class="menu-price" data-ar="28 ر.س" data-en="28 SAR">28 ر.س</span>
+                        </div>
+                        <p data-ar="مزيج رائع من الشوكولاتة والقهوة المثلجة" data-en="A wonderful blend of chocolate and iced coffee">مزيج رائع من الشوكولاتة والقهوة المثلجة</p>
+                    </div>
+                </div> -->
+
+                <!-- <div class="menu-card animate-on-scroll" data-category="cold">
+                    <div class="menu-card-image">
+                        <img src="1.png" alt="سموذي فواكه">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-ar="سموذي فواكه" data-en="Fruit Smoothie">سموذي فواكه</h3>
+                            <span class="menu-price" data-ar="24 ر.س" data-en="24 SAR">24 ر.س</span>
+                        </div>
+                        <p data-ar="مزيج طازج من الفواكه الموسمية المنعشة" data-en="Fresh blend of refreshing seasonal fruits">مزيج طازج من الفواكه الموسمية المنعشة</p>
+                    </div> 
+                </div> -->
+
+                <!-- Food -->
+                 <!-- <div class="menu-card animate-on-scroll" data-category="food">
+                    <div class="menu-card-image">
+                        <img src="3.png" alt="كلوب ساندويتش">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-ar="كلوب ساندويتش" data-en="Club Sandwich">كلوب ساندويتش</h3>
+                            <span class="menu-price" data-ar="32 ر.س" data-en="32 SAR">32 ر.س</span>
+                        </div>
+                        <p data-ar="ساندويتش كلوب مع دجاج مشوي وخضروات طازجة" data-en="Club sandwich with grilled chicken and fresh vegetables">ساندويتش كلوب مع دجاج مشوي وخضروات طازجة</p>
+                    </div>
+                </div> -->
+<!-- 
+                <div class="menu-card animate-on-scroll" data-category="food">
+                    <div class="menu-card-image">
+                        <img src="3.png" alt="كرواسون">
+                        <div class="menu-card-badge" data-ar="طازج يومياً" data-en="Fresh Daily">طازج يومياً</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-ar="كرواسون" data-en="Croissant">كرواسون</h3>
+                            <span class="menu-price" data-ar="18 ر.س" data-en="18 SAR">18 ر.س</span>
+                        </div>
+                        <p data-ar="كرواسون فرنسي طازج محشو بالجبن أو الشوكولاتة" data-en="Fresh French croissant filled with cheese or chocolate">كرواسون فرنسي طازج محشو بالجبن أو الشوكولاتة</p>
+                    </div>
+                </div>  -->
+
+                <!-- Desserts -->
+                <div class="menu-card animate-on-scroll" data-category="dessert">
+                    <div class="menu-card-image">
+                        <img src="3.png" alt="حلويات كورية ">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-ar="حلويات كورية " data-en="Cheesecake"> حلويات كورية</h3>
+                            <span class="menu-price" data-ar="26 ر.س" data-en="26 SAR">26 ر.س</span>
+                        </div>
+                        <p data-ar="حلويات" data-en="Creamy cheesecake with fresh berry sauce">حلويات كورية لذيذة</p>
+                    </div>
+                </div>
+
+                <!-- <div class="menu-card animate-on-scroll" data-category="dessert">
+                    <div class="menu-card-image">
+                        <img src="3.png" alt="كنافة">
+                        <div class="menu-card-badge" data-ar="تراثي" data-en="Heritage">تراثي</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-ar="كنافة" data-en="Kunafa">كنافة</h3>
+                            <span class="menu-price" data-ar="22 ر.س" data-en="22 SAR">22 ر.س</span>
+                        </div>
+                        <p data-ar="كنافة ساخنة بالجبن مع القطر العربي" data-en="Hot cheese kunafa with Arabic syrup">كنافة ساخنة بالجبن مع القطر العربي</p>
+                    </div>
+                </div> -->
+
+                <div class="menu-card animate-on-scroll" data-category="dessert">
+                    <div class="menu-card-image">
+                        <img src="3.png" alt="بان كيك">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 data-ar="بان كيك" data-en="Pancakes">بان كيك</h3>
+                            <span class="menu-price" data-ar="28 ر.س" data-en="28 SAR">28 ر.س</span>
+                        </div>
+                        <p data-ar="بان كيك هش مع العسل والفواكه الطازجة" data-en="Fluffy pancakes with honey and fresh fruits">بان كيك هش مع العسل والفواكه الطازجة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> 
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag" data-ar="لحظات مميزة" data-en="Special Moments">لحظات مميزة</span>
+                <h2 class="section-title" data-ar="أجواء سنجافيه" data-en="Sinjafeh Atmosphere">أجواء سنجافيه</h2>
+                <div class="section-divider">
+                    <span></span><i class="fas fa-camera"></i><span></span>
+                </div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-large animate-on-scroll">
+                    <img src="cafe-photo.png" alt="أجواء الكافيه">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span data-ar="الأجواء الداخلية" data-en="Interior Atmosphere">الأجواء الداخلية</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="7.jpeg" alt="المشروبات">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span data-ar="مشروباتنا المميزة" data-en="Our Special Drinks">مشروباتنا المميزة</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="5.jpeg" alt="الحلويات">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span data-ar="حلوياتنا الشهية" data-en="Our Delicious Desserts">حلوياتنا الشهية</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll">
+                    <img src="6.jpeg" alt="سنجافيه">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span data-ar="سنجافيه" data-en="Sinjafeh">سنجافيه</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-wide animate-on-scroll">
+                    <img src="2.png" alt="الأجواء المسائية">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span data-ar="الأجواء المسائية" data-en="Evening Atmosphere">الأجواء المسائية</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" aria-label="Close"><i class="fas fa-times"></i></button>
+        <button class="lightbox-prev" aria-label="Previous"><i class="fas fa-chevron-right"></i></button>
+        <button class="lightbox-next" aria-label="Next"><i class="fas fa-chevron-left"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+        </div>
+    </div>
+
+    <!-- Location Section -->
+    <section id="location">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag" data-ar="زورونا" data-en="Visit Us">زورونا</span>
+                <h2 class="section-title" data-ar="موقعنا" data-en="Our Location">موقعنا</h2>
+                <div class="section-divider">
+                    <span></span><i class="fas fa-map-marker-alt"></i><span></span>
+                </div>
+            </div>
+            <div class="location-grid">
+                <div class="location-map animate-on-scroll">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115000!2d45.5!3d25.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDU0JzAwLjAiTiA0NcKwMzAnMDAuMCJF!5e0!3m2!1sar!2ssa!4v1700000000000!5m2!1sar!2ssa"
+                        width="100%" height="450" style="border:0; border-radius: 16px;" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="location-info animate-on-scroll">
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-card-content">
+                            <h3 data-ar="العنوان" data-en="Address">العنوان</h3>
+                            <p data-ar="محطة سما - الغاط" data-en="Sama Station - Al-Ghat">محطة سما - الغاط</p>
+                            <p data-ar="طريق الرياض - القصيم" data-en="Riyadh - Qassim Highway">طريق الرياض - القصيم</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-card-content">
+                            <h3 data-ar="ساعات العمل" data-en="Working Hours">ساعات العمل</h3>
+                            <p data-ar="يومياً من 6:00 صباحاً" data-en="Daily from 6:00 AM">يومياً من 6:00 صباحاً</p>
+                            <p data-ar="حتى 12:00 منتصف الليل" data-en="Until 12:00 Midnight">حتى 12:00 منتصف الليل</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-card-content">
+                            <h3 data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</h3>
+                            <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c3aaada5ac83b0aaada9a2a5a6abeda0acae">[email&#160;protected]</a></p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <div class="info-card-content">
+                            <h3 data-ar="تابعنا" data-en="Follow Us">تابعنا</h3>
+                            <div class="social-links">
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                                <a href="#" aria-label="Snapchat"><i class="fab fa-snapchat-ghost"></i></a>
+                                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-bg-pattern"></div>
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag" data-ar="نسعد بتواصلكم" data-en="We'd Love to Hear From You">نسعد بتواصلكم</span>
+                <h2 class="section-title" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h2>
+                <div class="section-divider">
+                    <span></span><i class="fas fa-paper-plane"></i><span></span>
+                </div>
+            </div>
+            <div class="contact-wrapper animate-on-scroll">
+                <div class="contact-info-side">
+                    <h3 data-ar="نحب نسمع منكم" data-en="We Love to Hear From You">نحب نسمع منكم</h3>
+                    <p data-ar="سواء كان لديكم استفسار، اقتراح، أو ترغبون بحجز خاص، لا تترددوا بالتواصل معنا." data-en="Whether you have an inquiry, suggestion, or would like a special reservation, don't hesitate to contact us.">سواء كان لديكم استفسار، اقتراح، أو ترغبون بحجز خاص، لا تترددوا بالتواصل معنا.</p>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <i class="fas fa-envelope"></i>
+                            <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="1970777f76596a707773787f7c71377a7674">[email&#160;protected]</a></span>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fas fa-map-pin"></i>
+                            <span data-ar="محطة سما - الغاط، طريق الرياض - القصيم" data-en="Sama Station - Al-Ghat, Riyadh-Qassim Highway">محطة سما - الغاط، طريق الرياض - القصيم</span>
+                        </div>
+                    </div>
+                    <div class="contact-decoration">
+                        <img src="./logo.png" alt="سنجافيه" class="contact-logo">
+                    </div>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <div class="form-field">
+                            <label for="name" data-ar="الاسم الكريم" data-en="Full Name">الاسم الكريم</label>
+                            <input type="text" id="name" name="name" required data-placeholder-ar="أدخل اسمك" data-placeholder-en="Enter your name" placeholder="أدخل اسمك">
+                            <span class="form-field-focus"></span>
+                        </div>
+                        <div class="form-field">
+                            <label for="email" data-ar="البريد الإلكتروني" data-en="Email Address">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" required placeholder="info@senjafeh.com" dir="ltr">
+                            <span class="form-field-focus"></span>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="phone" data-ar="رقم الجوال" data-en="Phone Number">رقم الجوال</label>
+                        <input type="tel" id="phone" name="phone" placeholder="0509782414" dir="ltr">
+                        <span class="form-field-focus"></span>
+                    </div>
+                    <div class="form-field">
+                        <label for="subject" data-ar="الموضوع" data-en="Subject">الموضوع</label>
+                        <select id="subject" name="subject" required>
+                            <option value="" disabled selected data-ar="اختر الموضوع" data-en="Select Subject">اختر الموضوع</option>
+                            <option value="inquiry" data-ar="استفسار عام" data-en="General Inquiry">استفسار عام</option>
+                            <option value="reservation" data-ar="حجز خاص" data-en="Special Reservation">حجز خاص</option>
+                            <option value="feedback" data-ar="ملاحظات واقتراحات" data-en="Feedback & Suggestions">ملاحظات واقتراحات</option>
+                            <option value="complaint" data-ar="شكوى" data-en="Complaint">شكوى</option>
+                            <option value="other" data-ar="أخرى" data-en="Other">أخرى</option>
+                        </select>
+                        <span class="form-field-focus"></span>
+                    </div>
+                    <div class="form-field">
+                        <label for="message" data-ar="الرسالة" data-en="Message">الرسالة</label>
+                        <textarea id="message" name="message" rows="5" required data-placeholder-ar="اكتب رسالتك هنا..." data-placeholder-en="Write your message here..." placeholder="اكتب رسالتك هنا..."></textarea>
+                        <span class="form-field-focus"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,60 1440,60 L1440,120 L0,120 Z" fill="currentColor"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="./logo.png" alt="سنجافيه" class="footer-logo">
+                    <h3 data-ar="سنجافيه" data-en="Sinjafeh">سنجافيه</h3>
+                    <p data-ar="حيث تلتقي النكهات الأصيلة بالأجواء العصرية. نقدم لكم تجربة قهوة فريدة على طريق الرياض - القصيم." data-en="Where authentic flavors meet modern vibes. We offer you a unique coffee experience on the Riyadh-Qassim highway.">حيث تلتقي النكهات الأصيلة بالأجواء العصرية. نقدم لكم تجربة قهوة فريدة على طريق الرياض - القصيم.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#hero" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                        <li><a href="#about" data-ar="من نحن" data-en="About">من نحن</a></li>
+                        <li><a href="#menu" data-ar="القائمة" data-en="Menu">القائمة</a></li>
+                        <li><a href="#gallery" data-ar="الأجواء" data-en="Gallery">الأجواء</a></li>
+                        <li><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <!-- <div class="footer-hours">
+                    <h4 data-ar="ساعات العمل" data-en="Working Hours">ساعات العمل</h4>
+                    <ul>
+                        <li><span data-ar="السبت - الخميس" data-en="Sat - Thu">السبت - الخميس</span><span data-ar="6:00 ص - 12:00 م" data-en="6:00 AM - 12:00 AM">6:00 ص - 12:00 م</span></li>
+                        <li><span data-ar="الجمعة" data-en="Friday">الجمعة</span><span data-ar="2:00 م - 12:00 م" data-en="2:00 PM - 12:00 AM">2:00 م - 12:00 م</span></li>
+                    </ul>
+                </div> -->
+                <div class="footer-social">
+                    <h4 data-ar="تابعنا" data-en="Follow Us">تابعنا</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" aria-label="Snapchat"><i class="fab fa-snapchat-ghost"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-ar="© 2026 سنجافيه. جميع الحقوق محفوظة." data-en="© 2026 Sinjafeh. All Rights Reserved.">© 2026 سنجافيه. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="./script.js"></script>
+</body>
+
+</html>
